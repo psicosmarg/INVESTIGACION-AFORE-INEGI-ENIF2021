@@ -1,0 +1,8 @@
+<DescargaMasiva>
+  <Descarga totalMb="3.21 MB" aut="98fbfe87-ed86-457e-af90-f97ec48ff244" />
+  <Archivos>
+    <Archivo>https://www.inegi.org.mx/contenidos/programas/enif/2021/microdatos/enif_2021_bd_csv.zip</Archivo>
+    <Archivo>https://www.inegi.org.mx/contenidos/programas/enif/2021/microdatos/enif_2021_fd_pdf.zip</Archivo>
+    <Archivo>https://www.inegi.org.mx/contenidos/programas/enif/2021/microdatos/enif_2021_modelo_er_pdf.zip</Archivo>
+  </Archivos>
+</DescargaMasiva>
